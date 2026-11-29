@@ -1,21 +1,13 @@
-## Ticket Jira
 
-- Référence :
-- Lien :
-
-## Objectif
-
-## Modifications apportées
+## Modifications
 
 -
 
 ## Vérifications
 
-- [ ] Respect du périmètre du ticket
-- [ ] Vérification du fonctionnement
-- [ ] Vérification des fichiers sensibles
-- [ ] Exécution des tests applicables
+- [ ]
 
-## Informations complémentaires
+## Ticket Jira
 
-Aucune.
+- Référence :
+- Lien :
